@@ -2,7 +2,7 @@
 $servername = "localhost";
 $username = "root"; // Default XAMPP username
 $password = "";     // Default XAMPP password
-$dbname = "Lab_7";
+$dbname = "lab_7";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
 
